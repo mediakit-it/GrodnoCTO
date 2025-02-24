@@ -1,7 +1,5 @@
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:grodno_sto/src/core/presentation/widgets/navigation_widget/bloc/navigation_bloc.dart';
 import 'package:grodno_sto/src/features/profile/presentation/widgets/profile_button.dart';
 
 class ProfilePage extends StatelessWidget {
