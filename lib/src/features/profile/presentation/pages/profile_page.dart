@@ -2,6 +2,7 @@ import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:grodno_sto/src/core/presentation/widgets/navigation_widget/bloc/navigation_bloc.dart';
+import 'package:grodno_sto/src/features/profile/presentation/pages/profile/profile.dart';
 import 'package:grodno_sto/src/features/profile/presentation/widgets/profile_button.dart';
 
 class ProfilePage extends StatelessWidget {
@@ -62,13 +63,21 @@ class ProfilePage extends StatelessWidget {
               ],
             ),
             const SizedBox(height: 24),
-            ProfileButton(name: 'Профиль', onPressed: () {}),
+            ProfileButton(
+                name: 'Профиль',
+                onPressed: () {
+                  Navigator.push(
+                    context,
+                    MaterialPageRoute(builder: (context) => const Profile()),
+                  );
+                }),
             ProfileButton(name: 'Уведомления', onPressed: () {}),
             ProfileButton(name: 'Мои баллы', onPressed: () {}),
             ProfileButton(name: 'Гараж автомобилей', onPressed: () {}),
             ProfileButton(name: 'Мои заявки', onPressed: () {}),
             ProfileButton(name: 'Оценить ремонт автомобиля', onPressed: () {}),
-            ProfileButton(name: 'Чат с технической поддержкой', onPressed: () {}),
+            ProfileButton(
+                name: 'Чат с технической поддержкой', onPressed: () {}),
             ProfileButton(name: 'Выйти', onPressed: () {}),
           ],
         ),

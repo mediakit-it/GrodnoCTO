@@ -24,6 +24,7 @@ class MyApp extends StatelessWidget {
     final bool isSmallScreen = MediaQuery.sizeOf(context).width < 400;
 
     return MaterialApp(
+      debugShowCheckedModeBanner: false,
       title: 'Гродно СТО',
       theme: Theme.of(context).copyWith(
         textTheme: TextStyleTheme.lightTextTheme
